@@ -41,7 +41,7 @@
     "The configuration is invalid: anonymous bind is not allowed." : "Konfigurationen är ogiltig. Anonym bindning är inte tillåten.",
     "The configuration is valid and the connection could be established!" : "Inställningen är giltig och anslutningen kunde upprättas!",
     "The configuration is valid, but the Bind failed. Please check the server settings and credentials." : "Konfigurationen är giltig, men bindningen misslyckades. Kontrollera serverinställningarna och inloggningsuppgifterna.",
-    "The configuration is invalid. Please have a look at the logs for further details." : "Inställningen är ogiltig. Vänligen se ownCloud-loggen för fler detaljer.",
+    "The configuration is invalid. Please have a look at the logs for further details." : "Inställningen är ogiltig. Se ownCloud-loggen för mer information.",
     "Failed to delete the server configuration" : "Misslyckades med att radera serverinställningen",
     "Failed to clear the mappings." : "Fel vid rensning av mappningar",
     "No data specified" : "Ingen data har angetts",
