@@ -3,7 +3,7 @@
 SETUP_SCRIPTS_DIR="setup-scripts"
 
 cd "$(dirname "$0")"
-TESTSCRIPTS=`find ./Lib/ -name "*.php"`
+TESTSCRIPTS=$(find ./Lib/ -name "*.php")
 for SCRIPT in ${TESTSCRIPTS}
 do
     CMD="./run-test.sh $SCRIPT"
